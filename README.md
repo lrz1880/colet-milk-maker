@@ -1,6 +1,6 @@
 **纯AI项目，自用可行**
 
-# Colet Milk Maker — 卡伦特冲奶机 Home Assistant 集成（机智云）
+# Colet Milk Maker — 卡伦特冲奶机（三代） Home Assistant 集成（机智云）
 
 把绑定在「卡伦特冲奶机」官方 App 的冲奶机通过机智云云端接入 Home Assistant。集成位于 `custom_components/colet_milk`，可单独打包成 zip 安装。
 
