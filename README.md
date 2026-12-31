@@ -57,16 +57,26 @@ Bottleplace=1  其余标志位=0（tempCheck、boxPlace、watertank、mix、iswa
 
 ## 安装
 
-要求 Home Assistant 2025.1 或更新版本（代码按 2025.1.4 的类型/接口编写；其他版本未验证）。无需额外 Python 依赖，也不需要 HACS。
+要求 Home Assistant 2025.1 或更新版本（代码按 2025.1.4 的类型/接口编写；其他版本未验证）。无需额外 Python 依赖；推荐用 HACS 安装，也可手动装。
 
-### 方式一：zip 包（推荐给手动安装）
+### 方式一：HACS（推荐）
 
-1. 把 `colet_milk-1.0.2.zip` 解压到 Home Assistant 配置目录（包含 `configuration.yaml` 的那个目录，HA OS 为 `/config`）。解压后应得到 `…/config/custom_components/colet_milk/manifest.json`。
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=lrz1880&repository=colet-milk-maker&category=integration)
+
+1. HACS → 集成 → 右上角 ⋮ → **自定义存储库**，添加 `https://github.com/lrz1880/colet-milk-maker`，类型选「集成」。
+2. 在 HACS 里搜索 **Colet Milk Maker** 并下载。
+3. 重启 Home Assistant。
+4. 「设置 → 设备与服务 → 添加集成」，搜索 **Colet Milk Maker**。
+5. 账号填写官方 App 登录的手机号；密码填 `123456`（见下方说明）；数据中心选「中国」。下一步会列出该账号下的卡伦特冲奶机，选中后完成。
+
+### 方式二：zip 包（手动安装）
+
+1. 把 `colet_milk-1.0.3.zip` 解压到 Home Assistant 配置目录（包含 `configuration.yaml` 的那个目录，HA OS 为 `/config`）。解压后应得到 `…/config/custom_components/colet_milk/manifest.json`。
 2. 重启 Home Assistant。
 3. 「设置 → 设备与服务 → 添加集成」，搜索 **Colet Milk Maker**。
 4. 账号填写官方 App 登录的手机号；密码填 `123456`（见下方说明）；数据中心选「中国」。下一步会列出该账号下的卡伦特冲奶机，选中后完成。
 
-### 方式二：直接复制目录
+### 方式三：直接复制目录
 
 把仓库里的 `custom_components/colet_milk` 整个目录复制到 `<HA config>/custom_components/colet_milk`，然后重启并按上面第 3–4 步添加。
 

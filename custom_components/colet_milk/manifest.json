@@ -1,11 +1,13 @@
 {
   "domain": "colet_milk",
   "name": "Colet Milk Maker",
-  "codeowners": [],
+  "codeowners": ["@lrz1880"],
   "config_flow": true,
   "dependencies": [],
+  "documentation": "https://github.com/lrz1880/colet-milk-maker",
   "integration_type": "device",
   "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/lrz1880/colet-milk-maker/issues",
   "requirements": [],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
