@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Gizwits",
+        "description": "Sign in with the Gizwits account that your Kalunte formula maker is bound to. The account is stored only in this Home Assistant instance and sent only to the Gizwits cloud.",
+        "data": {
+          "username": "Gizwits account (phone or email)",
+          "password": "Password",
+          "region": "Data center"
+        },
+        "data_description": {
+          "username": "The phone number (or email) you sign in with in the vendor app.",
+          "password": "For the app's SMS-code sign-in, enter 123456 — the fixed password the app uses internally, not the SMS code.",
+          "region": "Choose China for mainland accounts."
+        }
+      },
+      "pick_device": {
+        "title": "Choose a formula maker",
+        "description": "These supported devices are bound to your Gizwits account. Choose the one to add.",
+        "data": {
+          "did": "Device"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The account or password was not accepted. For the app's SMS-code sign-in, try the phone number with password 123456 (the app's fixed initial password).",
+      "cannot_connect": "Could not reach the Gizwits cloud. Check the network or try another data center.",
+      "api_error": "The Gizwits cloud rejected the request. Please try again later.",
+      "no_devices": "No supported Kalunte formula maker (product key …6042) is bound to this account.",
+      "unknown": "Unexpected error. Check the Home Assistant log."
+    },
+    "abort": {
+      "already_configured": "This formula maker is already configured."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "brewing": {"name": "Brewing"},
+      "heating": {"name": "Heating"},
+      "draining": {"name": "Draining"},
+      "online": {"name": "Online"},
+      "alert_temp_check": {"name": "Water temperature abnormal"},
+      "alert_bottle_place": {"name": "Bottle placement abnormal"},
+      "alert_box_place": {"name": "Formula box placement abnormal"},
+      "alert_water_tank": {"name": "Water tank empty"},
+      "alert_mix": {"name": "Mixing chamber placement abnormal"},
+      "alert_cooling_water": {"name": "Cooling chamber water too low"}
+    },
+    "sensor": {
+      "water_temperature": {"name": "Water temperature"},
+      "last_report": {"name": "Last report"},
+      "firmware_generation": {"name": "Firmware generation"}
+    },
+    "select": {
+      "temperature_level": {"name": "Temperature level"}
+    },
+    "number": {
+      "volume": {"name": "Volume"},
+      "formula_concentration": {"name": "Formula concentration"}
+    },
+    "button": {
+      "start_brew": {"name": "Start brewing"},
+      "stop_brew": {"name": "Stop brewing"},
+      "warm_water": {"name": "Warm water"},
+      "drain_water": {"name": "Drain (experimental)"}
+    }
+  }
+}

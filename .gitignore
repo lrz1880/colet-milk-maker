@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# 本地调试凭据与临时文件
+tools/.session.json
+.attach_pid*

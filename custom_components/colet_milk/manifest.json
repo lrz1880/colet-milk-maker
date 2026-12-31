@@ -1,0 +1,11 @@
+{
+  "domain": "colet_milk",
+  "name": "Colet Milk Maker",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "1.0.2"
+}

@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "连接机智云",
+        "description": "使用绑定了卡伦特冲奶机的机智云账号登录。账号只保存在当前 Home Assistant 实例中，并且只发送给机智云。",
+        "data": {
+          "username": "机智云账号（手机号或邮箱）",
+          "password": "密码",
+          "region": "数据中心"
+        },
+        "data_description": {
+          "username": "填 App 里登录用的手机号；用邮箱注册的账号填邮箱。",
+          "password": "App 用验证码登录时请填 123456——这是 App 内部实际使用的固定密码，不是短信验证码。",
+          "region": "大陆账号选中国。"
+        }
+      },
+      "pick_device": {
+        "title": "选择冲奶机",
+        "description": "以下是该账号下已绑定的受支持设备，请选择要添加的一台。",
+        "data": {
+          "did": "设备"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "账号或密码不正确。用 App 验证码登录的用户请填手机号，密码填 123456（App 内部固定初始密码）。",
+      "cannot_connect": "无法连接机智云，请检查网络或尝试其他数据中心。",
+      "api_error": "机智云接口拒绝了请求，请稍后再试。",
+      "no_devices": "该账号下没有找到受支持的卡伦特冲奶机（产品 key …6042）。",
+      "unknown": "发生未知错误，请查看 Home Assistant 日志。"
+    },
+    "abort": {
+      "already_configured": "这台冲奶机已经配置过了。"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "brewing": {"name": "冲奶中"},
+      "heating": {"name": "加热中"},
+      "draining": {"name": "排水中"},
+      "online": {"name": "在线"},
+      "alert_temp_check": {"name": "水温异常"},
+      "alert_bottle_place": {"name": "奶瓶放置异常"},
+      "alert_box_place": {"name": "粉盒放置异常"},
+      "alert_water_tank": {"name": "水箱缺水"},
+      "alert_mix": {"name": "混合仓放置异常"},
+      "alert_cooling_water": {"name": "冷却仓水量过低"}
+    },
+    "sensor": {
+      "water_temperature": {"name": "水温"},
+      "last_report": {"name": "最后上报时间"},
+      "firmware_generation": {"name": "固件代次"}
+    },
+    "select": {
+      "temperature_level": {"name": "水温档位"}
+    },
+    "number": {
+      "volume": {"name": "奶量"},
+      "formula_concentration": {"name": "奶粉配比"}
+    },
+    "button": {
+      "start_brew": {"name": "开始冲奶"},
+      "stop_brew": {"name": "停止冲奶"},
+      "warm_water": {"name": "温水"},
+      "drain_water": {"name": "排水（实验）"}
+    }
+  }
+}

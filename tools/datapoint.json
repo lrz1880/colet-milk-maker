@@ -1,0 +1,352 @@
+{
+ "name": "卡伦特冲奶机",
+ "packetVersion": "0x00000004",
+ "protocolType": "standard",
+ "product_key": "7f65d22016714defb440e89fc3576042",
+ "entities": [
+  {
+   "display_name": "机智云开发套件",
+   "attrs": [
+    {
+     "display_name": "Brew",
+     "name": "Brew",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 0,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 0
+     },
+     "type": "status_writable",
+     "id": 0,
+     "desc": "冲奶"
+    },
+    {
+     "display_name": "hot",
+     "name": "hot",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 0,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 1
+     },
+     "type": "status_writable",
+     "id": 1,
+     "desc": "加热"
+    },
+    {
+     "display_name": "drain",
+     "name": "drain",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 0,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 2
+     },
+     "type": "status_writable",
+     "id": 2,
+     "desc": "排水"
+    },
+    {
+     "display_name": "mixed",
+     "name": "mixed",
+     "data_type": "uint8",
+     "position": {
+      "byte_offset": 1,
+      "unit": "byte",
+      "len": 1,
+      "bit_offset": 0
+     },
+     "uint_spec": {
+      "addition": 1,
+      "max": 39,
+      "ratio": 1,
+      "min": 9
+     },
+     "type": "status_writable",
+     "id": 3,
+     "desc": "奶粉配比"
+    },
+    {
+     "display_name": "yield",
+     "name": "yield",
+     "data_type": "uint8",
+     "position": {
+      "byte_offset": 2,
+      "unit": "byte",
+      "len": 1,
+      "bit_offset": 0
+     },
+     "uint_spec": {
+      "addition": 10,
+      "max": 240,
+      "ratio": 1,
+      "min": 20
+     },
+     "type": "status_writable",
+     "id": 4,
+     "desc": "奶量"
+    },
+    {
+     "display_name": "TempLevel",
+     "name": "TempLevel",
+     "data_type": "uint8",
+     "position": {
+      "byte_offset": 3,
+      "unit": "byte",
+      "len": 1,
+      "bit_offset": 0
+     },
+     "uint_spec": {
+      "addition": 0,
+      "max": 23,
+      "ratio": 1,
+      "min": 0
+     },
+     "type": "status_writable",
+     "id": 5,
+     "desc": ""
+    },
+    {
+     "display_name": "errorCode",
+     "name": "errorCode",
+     "data_type": "uint8",
+     "position": {
+      "byte_offset": 4,
+      "unit": "byte",
+      "len": 1,
+      "bit_offset": 0
+     },
+     "uint_spec": {
+      "addition": 0,
+      "max": 10,
+      "ratio": 1,
+      "min": 0
+     },
+     "type": "status_readonly",
+     "id": 6,
+     "desc": "错误码\n6代表泡奶成功"
+    },
+    {
+     "display_name": "iswater",
+     "name": "iswater",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 5,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 0
+     },
+     "type": "alert",
+     "id": 7,
+     "desc": "是否有水"
+    },
+    {
+     "display_name": "tempCheck",
+     "name": "tempCheck",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 5,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 1
+     },
+     "type": "alert",
+     "id": 8,
+     "desc": "温度检测"
+    },
+    {
+     "display_name": "Bottleplace",
+     "name": "Bottleplace",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 5,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 2
+     },
+     "type": "alert",
+     "id": 9,
+     "desc": "奶瓶放置"
+    },
+    {
+     "display_name": "boxPlace",
+     "name": "boxPlace",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 5,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 3
+     },
+     "type": "alert",
+     "id": 10,
+     "desc": "粉盒放置"
+    },
+    {
+     "display_name": "watertank",
+     "name": "watertank",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 5,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 4
+     },
+     "type": "alert",
+     "id": 11,
+     "desc": "水箱放置"
+    },
+    {
+     "display_name": "mix",
+     "name": "mix",
+     "data_type": "bool",
+     "position": {
+      "byte_offset": 5,
+      "unit": "bit",
+      "len": 1,
+      "bit_offset": 5
+     },
+     "type": "alert",
+     "id": 12,
+     "desc": "混合仓放置"
+    }
+   ],
+   "name": "entity0",
+   "id": 0
+  }
+ ],
+ "ui": {
+  "object": {
+   "version": 4,
+   "showEditButton": false
+  },
+  "sections": [
+   {
+    "elements": [
+     {
+      "boolValue": false,
+      "object": {
+       "action": "entity0",
+       "bind": [
+        "entity0.Brew"
+       ],
+       "perm": "W"
+      },
+      "type": "QBooleanElement",
+      "key": "entity0.Brew",
+      "title": "Brew"
+     },
+     {
+      "boolValue": false,
+      "object": {
+       "action": "entity0",
+       "bind": [
+        "entity0.hot"
+       ],
+       "perm": "W"
+      },
+      "type": "QBooleanElement",
+      "key": "entity0.hot",
+      "title": "hot"
+     },
+     {
+      "boolValue": false,
+      "object": {
+       "action": "entity0",
+       "bind": [
+        "entity0.drain"
+       ],
+       "perm": "W"
+      },
+      "type": "QBooleanElement",
+      "key": "entity0.drain",
+      "title": "drain"
+     },
+     {
+      "title": "mixed",
+      "bind": "floatValue:float",
+      "object": {
+       "action": "entity0",
+       "bind": [
+        "entity0.mixed"
+       ],
+       "uint_spec": {
+        "max": 40,
+        "step": 1,
+        "min": 10
+       },
+       "perm": "W"
+      },
+      "value": 0,
+      "key": "entity0.mixed",
+      "maximumValue": 40,
+      "minimumValue": 10,
+      "type": "QFloatElement"
+     },
+     {
+      "title": "yield",
+      "bind": "floatValue:float",
+      "object": {
+       "action": "entity0",
+       "bind": [
+        "entity0.yield"
+       ],
+       "uint_spec": {
+        "max": 250,
+        "step": 1,
+        "min": 30
+       },
+       "perm": "W"
+      },
+      "value": 0,
+      "key": "entity0.yield",
+      "maximumValue": 250,
+      "minimumValue": 30,
+      "type": "QFloatElement"
+     },
+     {
+      "title": "TempLevel",
+      "bind": "floatValue:float",
+      "object": {
+       "action": "entity0",
+       "bind": [
+        "entity0.TempLevel"
+       ],
+       "uint_spec": {
+        "max": 23,
+        "step": 1,
+        "min": 0
+       },
+       "perm": "W"
+      },
+      "value": 0,
+      "key": "entity0.TempLevel",
+      "maximumValue": 23,
+      "minimumValue": 0,
+      "type": "QFloatElement"
+     },
+     {
+      "object": {
+       "action": "entity0",
+       "bind": [
+        "entity0.errorCode"
+       ],
+       "uint_spec": {
+        "max": 10,
+        "step": 1,
+        "min": 0
+       },
+       "perm": "N"
+      },
+      "type": "QLabelElement",
+      "key": "entity0.errorCode",
+      "title": "errorCode"
+     }
+    ]
+   }
+  ]
+ }
+}
